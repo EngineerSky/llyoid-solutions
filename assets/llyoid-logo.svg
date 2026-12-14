@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 108" fill="none">
+  <defs>
+    <linearGradient id="ll-logo-primary" x1="8" y1="6" x2="22" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1311"/>
+      <stop offset="100%" stop-color="#1E332E"/>
+    </linearGradient>
+    <linearGradient id="ll-logo-secondary" x1="24" y1="24" x2="34" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E564F"/>
+      <stop offset="100%" stop-color="#647A73"/>
+    </linearGradient>
+    <linearGradient id="ll-logo-copper" x1="8" y1="84" x2="72" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E88D67"/>
+      <stop offset="55%" stop-color="#C8643C"/>
+      <stop offset="100%" stop-color="#9A4524"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted Elongated LL Monogram -->
+  <path d="M8 6L18 12V96L8 90V6Z" fill="url(#ll-logo-primary)"/>
+  <path d="M24 24L33 30V80H24V24Z" fill="url(#ll-logo-secondary)"/>
+  <path d="M8 87H72L65 98H8V87Z" fill="url(#ll-logo-copper)"/>
+  <polygon points="18,78 24,84 18,87" fill="#E88D67"/>
+  <!-- LLYOID SOLUTIONS Wordmark -->
+  <text x="88" y="59" fill="#0A1311" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="700" font-size="36" letter-spacing="0.2em">LLYOID</text>
+  <text x="90" y="80" fill="#C8643C" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-weight="600" font-size="11.5" letter-spacing="0.34em">SOLUTIONS</text>
+</svg>
+

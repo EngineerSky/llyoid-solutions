@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 108" fill="none">
+  <defs>
+    <linearGradient id="ll-primary" x1="12" y1="6" x2="26" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1311"/>
+      <stop offset="100%" stop-color="#1E332E"/>
+    </linearGradient>
+    <linearGradient id="ll-secondary" x1="30" y1="24" x2="40" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E564F"/>
+      <stop offset="100%" stop-color="#647A73"/>
+    </linearGradient>
+    <linearGradient id="ll-copper" x1="14" y1="84" x2="76" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E88D67"/>
+      <stop offset="55%" stop-color="#C8643C"/>
+      <stop offset="100%" stop-color="#9A4524"/>
+    </linearGradient>
+  </defs>
+  <!-- Tall beveled primary vertical spine -->
+  <path d="M14 6L24 12V96L14 90V6Z" fill="url(#ll-primary)"/>
+  <!-- Stepped parallel secondary spire (LL symmetry) -->
+  <path d="M30 24L39 30V80H30V24Z" fill="url(#ll-secondary)"/>
+  <!-- Sweeping Burnished Copper foundation blade -->
+  <path d="M14 87L24 87H76L69 98H14V87Z" fill="url(#ll-copper)"/>
+  <!-- Precision copper corner prism notch -->
+  <polygon points="24,78 30,84 24,87" fill="#E88D67"/>
+</svg>
+
