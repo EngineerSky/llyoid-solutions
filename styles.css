@@ -727,6 +727,165 @@ h2 {
   transform: scale(1.04);
 }
 
+/* ==========================================================================
+   3D Spatial Visual Reality & AR HUD Overlays
+   ========================================================================== */
+.spatial-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.spatial-stage {
+  box-shadow: 0 28px 60px -28px rgba(0, 0, 0, 0.72), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transition: transform 300ms var(--ease), border-color var(--ease);
+}
+
+.spatial-stage:hover {
+  border-color: rgba(224, 122, 79, 0.45);
+}
+
+.spatial-stage img {
+  filter: saturate(0.45) contrast(1.08) brightness(0.62);
+}
+
+.stage-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at 50% 45%, rgba(10, 19, 17, 0.25) 0%, rgba(10, 19, 17, 0.78) 100%);
+  pointer-events: none;
+}
+
+/* Subtle AR Scanline Beam */
+.ar-scanline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  top: -10%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgba(224, 122, 79, 0.55) 35%, rgba(16, 185, 129, 0.65) 65%, transparent 100%);
+  box-shadow: 0 0 18px rgba(224, 122, 79, 0.45);
+  opacity: 0.55;
+  animation: arScan 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes arScan {
+  0% { top: -8%; opacity: 0; }
+  12% { opacity: 0.6; }
+  88% { opacity: 0.55; }
+  100% { top: 108%; opacity: 0; }
+}
+
+/* Precision AR Corner Reticles */
+.ar-corners {
+  position: absolute;
+  inset: 14px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ar-corners span {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: rgba(255, 255, 255, 0.34);
+  border-style: solid;
+}
+
+.ar-corners span:nth-child(1) { top: 0; left: 0; border-width: 1.5px 0 0 1.5px; border-top-left-radius: 4px; }
+.ar-corners span:nth-child(2) { top: 0; right: 0; border-width: 1.5px 1.5px 0 0; border-top-right-radius: 4px; }
+.ar-corners span:nth-child(3) { bottom: 0; left: 0; border-width: 0 0 1.5px 1.5px; border-bottom-left-radius: 4px; }
+.ar-corners span:nth-child(4) { bottom: 0; right: 0; border-width: 0 1.5px 1.5px 0; border-bottom-right-radius: 4px; }
+
+/* Stage Glassmorphic HUD Top & Bottom Bars */
+.stage-hud-top {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: 18px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.hud-chip,
+.hud-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(10, 19, 17, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--light);
+  white-space: nowrap;
+}
+
+.hud-metric {
+  color: #f4b18e;
+  border-color: rgba(224, 122, 79, 0.34);
+}
+
+.stage-hud-bottom {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 16px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.stage-hud-bottom span {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: rgba(10, 19, 17, 0.68);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  color: var(--light-muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-visual-card .hero-live-pill {
+  z-index: 5;
+}
+
+.hero-visual-card .hero-monogram,
+.hero-visual-card .hero-visual-caption {
+  z-index: 5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ar-scanline {
+    animation: none;
+    display: none;
+  }
+}
+
 .live-chip {
   position: absolute;
   left: 18px;
@@ -1928,6 +2087,12 @@ h2 {
   .metric span { font-size: 0.82rem; line-height: 1.3; display: block; }
   .hero-visual-card { aspect-ratio: 16 / 10; border-radius: 20px; }
   .hero-monogram { top: 14px; right: 14px; width: 56px; padding: 10px 9px; border-radius: 12px; }
+  .hero-live-pill { top: 14px; left: 14px; padding: 6px 10px; font-size: 0.62rem; max-width: calc(100% - 92px); }
+  .stage-hud-top { top: 12px; left: 12px; right: 12px; flex-wrap: wrap; gap: 6px; }
+  .hud-chip, .hud-metric { padding: 5px 9px; font-size: 0.6rem; }
+  .stage-hud-bottom { left: 12px; right: 12px; bottom: 12px; }
+  .stage-hud-bottom span { font-size: 0.56rem; }
+  .ar-corners { inset: 8px; }
 
   .nav {
     position: fixed;

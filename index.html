@@ -188,7 +188,16 @@
           <div class="hero-visual-card" id="heroCard">
             <img src="assets/images/hero-llyoid.jpg" alt="Llyoid Solutions architectural technology vision in Zimbabwe" class="hero-img" fetchpriority="high" decoding="async" />
             <div class="hero-visual-tint"></div>
+            <canvas class="spatial-canvas" id="heroSpatialCanvas" aria-hidden="true"></canvas>
+            <div class="ar-scanline" aria-hidden="true"></div>
+            <div class="ar-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
             <div class="hero-cursor-glow" id="heroGlow" aria-hidden="true"></div>
+
+            <!-- Live AR Spatial Telemetry Pill -->
+            <div class="hero-live-pill" aria-hidden="true">
+              <span class="pulse-dot"></span>
+              <span class="live-ticker-text" id="heroLiveTicker">SPATIAL CORE &middot; AI &amp; TELEMATICS LIVE</span>
+            </div>
 
             <!-- Sculptural Elongated Llyoid LL Monogram Watermark -->
             <div class="hero-monogram" aria-hidden="true">
@@ -358,8 +367,19 @@
 
         <div class="showcase-stack">
           <div class="showcase-item reveal">
-            <div class="showcase-media curtain-reveal">
+            <div class="showcase-media spatial-stage curtain-reveal" id="aiStage">
               <img src="assets/images/ai-analytics.jpg" alt="Llyoid Solutions AI, Data Analytics, and Business Process Automation" loading="lazy" />
+              <div class="stage-scrim" aria-hidden="true"></div>
+              <canvas class="spatial-canvas" id="aiNeuralCanvas" aria-hidden="true"></canvas>
+              <div class="ar-scanline" aria-hidden="true"></div>
+              <div class="ar-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="stage-hud-top" aria-hidden="true">
+                <span class="hud-chip"><i class="pulse-dot"></i>NEURAL ENGINE &middot; LIVE 3D</span>
+                <span class="hud-metric" id="aiLatency">11ms &middot; 99.4%</span>
+              </div>
+              <div class="stage-hud-bottom" aria-hidden="true">
+                <span>INTERACTIVE 3D NEURAL MESH &middot; REAL-TIME INFERENCE</span>
+              </div>
             </div>
             <div class="showcase-copy">
               <span class="label label-copper">AI, BI &amp; AUTOMATION</span>
@@ -369,8 +389,19 @@
           </div>
 
           <div class="showcase-item reverse reveal">
-            <div class="showcase-media curtain-reveal">
+            <div class="showcase-media spatial-stage curtain-reveal" id="fleetStage">
               <img src="assets/images/fleet-management.jpg" alt="Llyoid Solutions Fleet Management, GPS Telematics, and IoT Hardware" loading="lazy" />
+              <div class="stage-scrim" aria-hidden="true"></div>
+              <canvas class="spatial-canvas" id="fleetRadarCanvas" aria-hidden="true"></canvas>
+              <div class="ar-scanline" aria-hidden="true"></div>
+              <div class="ar-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="stage-hud-top" aria-hidden="true">
+                <span class="hud-chip"><i class="pulse-dot"></i>ZW GPS CORRIDOR &middot; LIVE RADAR</span>
+                <span class="hud-metric" id="fleetTelemetry">HRE &harr; BYO &middot; 48 UNITS</span>
+              </div>
+              <div class="stage-hud-bottom" aria-hidden="true">
+                <span>HARARE &middot; BULAWAYO &middot; MUTARE &middot; GWERU &middot; BEITBRIDGE</span>
+              </div>
             </div>
             <div class="showcase-copy">
               <span class="label label-copper">FLEET, TELEMATICS &amp; IOT</span>
