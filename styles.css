@@ -22,7 +22,7 @@
   --line: rgba(10, 19, 17, 0.12);
   --line-light: rgba(255, 255, 255, 0.14);
 
-  --container: 1560px;
+  --container: 1240px;
   --ease: 320ms cubic-bezier(0.22, 1, 0.36, 1);
 
   --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -39,6 +39,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 13.5px;
   background: var(--white);
   overflow-x: clip;
 }
@@ -46,12 +47,11 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 20px;
-  line-height: 1.72;
+  font-size: 16px;
+  line-height: 1.66;
   color: var(--ink);
   background: var(--white);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -73,7 +73,7 @@ textarea {
 }
 
 .container {
-  width: min(var(--container), calc(100% - 72px));
+  width: min(var(--container), calc(100% - 56px));
   margin-inline: auto;
 }
 
@@ -135,12 +135,12 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 98px;
-  gap: 24px;
+  height: 74px;
+  gap: 20px;
 }
 
 .brand-logo {
-  height: 70px;
+  height: 48px;
   width: auto;
   transition: transform var(--ease);
 }
@@ -152,7 +152,7 @@ textarea {
 .nav {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 28px;
 }
 
 .nav a {
@@ -231,9 +231,9 @@ textarea {
   align-items: center;
   justify-content: center;
   font-weight: 600;
-  font-size: 1.08rem;
+  font-size: 1rem;
   border-radius: 999px;
-  padding: 15px 32px;
+  padding: 12px 24px;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform var(--ease), background var(--ease), color var(--ease), box-shadow var(--ease);
@@ -260,7 +260,7 @@ textarea {
 .btn-copper {
   background: var(--copper);
   color: var(--white);
-  padding: 16px 34px;
+  padding: 13px 26px;
 }
 
 .btn-copper:hover {
@@ -272,7 +272,7 @@ textarea {
   background: transparent;
   color: var(--forest);
   border: 1.5px solid var(--forest);
-  padding: 15px 30px;
+  padding: 12px 24px;
 }
 
 .btn-outline:hover {
@@ -301,17 +301,17 @@ textarea {
    1. Asymmetric Split Hero with Live Depth
    ========================================================================== */
 .hero {
-  min-height: calc(100vh - 98px);
+  min-height: auto;
   display: flex;
   align-items: center;
-  padding: 56px 0 72px;
+  padding: 36px 0 52px;
   background: var(--white);
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 68px;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 48px;
   align-items: center;
 }
 
@@ -334,12 +334,12 @@ textarea {
 }
 
 .hero h1 {
-  margin: 0 0 24px;
+  margin: 0 0 18px;
   font-family: var(--font-display);
-  font-size: clamp(3.6rem, 6vw, 5.8rem);
+  font-size: clamp(2.65rem, 4.5vw, 4.25rem);
   font-weight: 800;
-  line-height: 1.04;
-  letter-spacing: -0.034em;
+  line-height: 1.06;
+  letter-spacing: -0.032em;
   color: var(--ink);
 }
 
@@ -351,51 +351,51 @@ textarea {
 }
 
 .hero-lead {
-  margin: 0 0 36px;
-  font-size: 1.35rem;
-  line-height: 1.68;
+  margin: 0 0 26px;
+  font-size: 1.14rem;
+  line-height: 1.64;
   color: var(--ink-muted);
-  max-width: 660px;
+  max-width: 580px;
 }
 
 .hero-cta {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 24px;
-  margin-bottom: 44px;
+  gap: 14px;
+  margin-bottom: 30px;
 }
 
 .hero-metrics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  padding-top: 26px;
+  gap: 18px;
+  padding-top: 20px;
   border-top: 1px solid var(--line);
 }
 
 .metric strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 2.55rem;
+  font-size: 2.15rem;
   font-weight: 700;
   line-height: 1.1;
   color: var(--ink);
 }
 
 .metric span {
-  font-size: 1.08rem;
+  font-size: 0.98rem;
   color: var(--ink-muted);
 }
 
 /* Interactive 3D Hero Visual Card */
 .hero-visual-card {
   position: relative;
-  border-radius: 28px;
+  border-radius: 24px;
   overflow: hidden;
   background: var(--forest);
-  aspect-ratio: 4 / 4.7;
-  box-shadow: 0 38px 76px -34px rgba(10, 19, 17, 0.45);
+  aspect-ratio: 4 / 4.2;
+  box-shadow: 0 32px 64px -30px rgba(10, 19, 17, 0.42);
   transform-style: preserve-3d;
   transition: transform 220ms ease-out, box-shadow 300ms ease;
 }
@@ -410,7 +410,7 @@ textarea {
 
 @keyframes slowBreathe {
   0% { transform: scale(1); }
-  100% { transform: scale(1.06); }
+  100% { transform: scale(1.03); }
 }
 
 .hero-visual-tint {
@@ -536,7 +536,7 @@ textarea {
    Shared Sections
    ========================================================================== */
 .section {
-  padding: 104px 0;
+  padding: 76px 0;
 }
 
 .section-white { background: var(--white); }
@@ -547,9 +547,9 @@ textarea {
 .section-top {
   display: grid;
   grid-template-columns: 1fr 0.9fr;
-  gap: 40px;
+  gap: 36px;
   align-items: end;
-  margin-bottom: 56px;
+  margin-bottom: 40px;
 }
 
 .label {
@@ -567,9 +567,9 @@ textarea {
 h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.65rem, 4.4vw, 4rem);
+  font-size: clamp(2.15rem, 3.6vw, 3.25rem);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.028em;
 }
 
@@ -2027,14 +2027,11 @@ h2 {
 }
 
 @media (max-width: 768px) {
-  body { font-size: 17px; }
-  body { font-size: 16px; line-height: 1.6; }
+  html { font-size: 13.5px; }
+  body { font-size: 15px; line-height: 1.58; }
   .container { width: calc(100% - 32px); }
-  .header-inner { height: 76px; }
-  .brand-logo { height: 50px; }
-  .hero { min-height: auto; padding: 36px 0 60px; }
-  .header-inner { height: 68px; gap: 12px; }
-  .brand-logo { height: 44px; max-width: 190px; }
+  .header-inner { height: 64px; gap: 12px; }
+  .brand-logo { height: 40px; max-width: 180px; }
 
   /* Prevent grid children from overflowing horizontally */
   .hero-grid > *,
